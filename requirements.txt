@@ -1,0 +1,7 @@
+mcp
+openai
+python-dotenv
+requests
+gcsa
+google-auth-oauthlib
+google-auth-httplib2
