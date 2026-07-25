@@ -134,6 +134,4 @@ start_time 必须使用 ISO 8601 格式（例如 2026-06-15T14:00:00）。
 - DeepSeek 账户需有余额；402 错误表示余额不足
 - Windows 下已处理 stdio 编码（UTF-8 / GBK 兼容）
 
-## License
 
-MIT
